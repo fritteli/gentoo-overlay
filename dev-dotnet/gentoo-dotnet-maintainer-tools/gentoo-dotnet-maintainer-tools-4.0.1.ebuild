@@ -47,7 +47,7 @@ else
 fi
 
 SRC_URI+=" ${NUGET_URIS} "
-S="${WORKDIR}/${P}/Source/v${MAJOR}"
+S="${WORKDIR}/${P}/code/source/v${MAJOR}"
 
 LICENSE="GPL-2+"
 SLOT="0/${MAJOR}"
