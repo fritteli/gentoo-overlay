@@ -25,7 +25,7 @@ KEYWORDS="~amd64 ~arm64"
 DEPEND="acct-user/beszel-agent
 	acct-group/beszel"
 
-BDEPEND=">=dev-lang/go-1.26.6"
+BDEPEND=">=dev-lang/go-1.27.3"
 
 src_compile() {
 	cd internal/cmd/agent || die
